@@ -1,0 +1,178 @@
+.railway-coordination {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.railway-coordination h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px dashed #e0e0e0;
+}
+
+.hint {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 8px;
+}
+
+.train-info-card,
+.medicine-card,
+.station-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  border-left: 4px solid #3498db;
+}
+
+.medicine-card {
+  border-left-color: #2ecc71;
+}
+
+.station-card {
+  border-left-color: #e74c3c;
+}
+
+.train-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.train-header h4 {
+  color: #2c3e50;
+  font-size: 18px;
+  margin: 0;
+}
+
+.train-number {
+  background: #3498db;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.train-details {
+  display: grid;
+  gap: 12px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.detail-item:not(:last-child) {
+  border-bottom: 1px solid #eee;
+}
+
+.label {
+  color: #666;
+  font-size: 14px;
+}
+
+.value {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.value.highlight {
+  color: #e74c3c;
+}
+
+.dispatch-info,
+.station-info {
+  display: grid;
+  gap: 12px;
+}
+
+.dispatch-method,
+.dispatch-eta,
+.dispatch-status,
+.station-name,
+.preparation-status,
+.eta-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.dispatch-status,
+.preparation-status {
+  align-items: flex-start;
+}
+
+.method-label,
+.eta-label,
+.status-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.method-value,
+.eta-value,
+.status-value {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.method-value {
+  color: #2ecc71;
+  text-transform: capitalize;
+}
+
+.eta-value {
+  color: #3498db;
+}
+
+.status-value.success {
+  color: #2ecc71;
+}
+
+.status-value.warning {
+  color: #e74c3c;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2ecc71, #27ae60);
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.percentage {
+  font-weight: 600;
+  color: #2ecc71;
+  min-width: 40px;
+  text-align: right;
+}
